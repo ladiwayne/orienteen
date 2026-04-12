@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -45,11 +46,15 @@ export default function Footer() {
           viewport={{ once: true }}
         >
           <motion.div variants={columnVariants}>
-            <div className="mb-4 flex items-center space-x-2">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#5b19e0] to-[#3dc95b] text-sm font-bold text-white">
-                O
-              </div>
-              <span className="font-[family:var(--font-heading)] text-lg font-bold text-white">Orienteen</span>
+            <div className="mb-4">
+              <Image
+                src="/uploads/Orienteen Logo2.png"
+                alt="Orienteen"
+                width={140}
+                height={48}
+                className="h-12 w-auto object-contain"
+                loading="lazy"
+              />
             </div>
             <p className="text-sm leading-7 text-slate-300/88">
               Africa&apos;s Career Discovery Platform for Teens and Young People. Helping students, schools, and families connect education to real-world pathways and future-ready outcomes.

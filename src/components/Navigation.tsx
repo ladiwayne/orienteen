@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { AnimatePresence, motion } from 'framer-motion';
 
 const navItems = [
@@ -52,15 +53,14 @@ export default function Navigation() {
         <div className="rounded-[1.75rem] border border-[color:var(--border)] bg-white px-4 sm:px-6 shadow-[0_18px_50px_rgba(91,25,224,0.12)] backdrop-blur-xl transition-all duration-300">
           <div className="flex min-h-18 items-center justify-between gap-4 py-3">
             <Link href="/" className="flex items-center gap-3 group">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-[#5b19e0] via-[#7a3af4] to-[#3dc95b] text-lg font-black text-white shadow-[0_12px_24px_rgba(91,25,224,0.30)]">
-                O
-              </div>
-              <div>
-                <p className="font-[family:var(--font-heading)] text-lg font-bold tracking-tight text-slate-950 transition-colors">
-                  Orienteen
-                </p>
-
-              </div>
+              <Image
+                src="/uploads/Orienteen Logo.png"
+                alt="Orienteen"
+                width={120}
+                height={40}
+                className="h-10 w-auto object-contain"
+                priority
+              />
             </Link>
 
             <nav className="hidden items-center gap-7 text-sm font-semibold text-slate-700 md:flex">
