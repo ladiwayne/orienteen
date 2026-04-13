@@ -11,23 +11,23 @@ export default function HeroSection() {
   const slides = [
     {
       id: 1,
-      label: 'Teens discovering their options',
-      title: 'You are more than your grades',
-      detail: 'Orienteen helps you see what is actually possible — beyond exams, beyond pressure, beyond the obvious path.',
+      label: 'Modern Career Awareness',
+      title: 'Know your options. Own your path.',
+      detail: 'Orienteen brings career guidance to teenagers and young people across Africa — before the pressure of choosing takes over.',
       image: '/uploads/1775854511837-lashawn-dobbs-EGumSv9ohcc-unsplash.jpg',
     },
     {
       id: 2,
-      label: 'Real African students, real paths',
-      title: 'Your classmates are already exploring',
-      detail: 'Join thousands of young Africans figuring out what they want to do — and why it matters.',
+      label: 'Real Skills. Real Opportunities.',
+      title: 'Build skills. Access opportunities.',
+      detail: 'From webinars to on-ground orientation, we help young Africans develop practical skills and connect to opportunities that matter.',
       image: '/uploads/1775854512231-emmanuel-ikwuegbu-Z-KCM4gK8C8-unsplash.jpg',
     },
     {
       id: 3,
-      label: 'Future-ready young people',
-      title: 'Technology, ideas, and your generation',
-      detail: 'The careers of the future are already here. Orienteen helps you understand and access them.',
+      label: "Africa's Next Generation",
+      title: 'The careers of tomorrow are already here.',
+      detail: 'Modern careers look different from what you were taught. Orienteen helps you understand, explore, and step into your future with confidence.',
       image: '/uploads/1775854512357-iwaria-inc-vWqBjWbc_H4-unsplash.jpg',
     },
   ];
@@ -79,15 +79,15 @@ export default function HeroSection() {
           <div className="space-y-8 text-center lg:text-left">
             <motion.div variants={itemVariants} className="eyebrow">
               <span className="h-2.5 w-2.5 rounded-full bg-[color:var(--accent)]"></span>
-              <span className="text-sm font-semibold">Africa&apos;s Career Discovery Platform for Teens and Young People</span>
+              <span className="text-sm font-semibold">Career Discovery Community for Teens and Young People</span>
             </motion.div>
 
             <motion.div variants={itemVariants} className="space-y-6">
               <h1 className="font-[family:var(--font-heading)] text-5xl font-bold leading-[0.98] tracking-[-0.04em] text-white sm:text-6xl lg:text-7xl">
-                Discover your career path before you have to choose one.
+                Don&apos;t guess your future. Discover it.
               </h1>
               <p className="mx-auto max-w-2xl text-base leading-8 text-white/78 sm:text-lg lg:mx-0">
-                We help teenagers and young people in underserved communities discover modern careers, build real skills, and access opportunities — so they can step into the future with clarity and confidence.
+                We give Africa&apos;s teenagers and young people the guidance to explore modern careers, build real skills, and access opportunities — so they can move forward with clarity and confidence.
               </p>
             </motion.div>
 

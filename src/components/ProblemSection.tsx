@@ -59,7 +59,7 @@ export default function ProblemSection() {
           viewport={{ once: true }}
           className="mx-auto mb-14 max-w-3xl text-center text-lg leading-8 text-white/85"
         >
-          Orienteen Programs is dedicated to educating, empowering, and exposing young people in underserved communities to modern career pathways, digital skills training, and meaningful job opportunities — equipping the next generation with the tools they need to thrive in today&apos;s economy.
+          Africa&apos;s education system does not answer one key question: what career should you pursue? It leaves millions of young people unaware of modern career paths. Orienteen bridges that gap by filling the information deficit and exposing young Africans to real opportunities beyond traditional options.
         </motion.p>
 
         <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">

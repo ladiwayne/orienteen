@@ -43,10 +43,6 @@ export default function ImpactSection() {
             <h2 className="font-[family:var(--font-heading)] text-3xl font-bold tracking-[-0.04em] text-slate-950 sm:text-4xl lg:text-5xl">
               Bridging classroom learning and real-world readiness
             </h2>
-            <p className="max-w-2xl text-lg leading-8 text-slate-700">
-              Orienteen helps students think beyond traditional paths and helps schools improve guidance quality. We make career options visible, practical, and actionable while learners are still in school, out of school or done with school.
-            </p>
-
             <div className="space-y-3">
               {impactPoints.map((point) => (
                 <motion.article
